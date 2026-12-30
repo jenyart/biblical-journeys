@@ -1,0 +1,50 @@
+*{box-sizing:border-box}
+:root{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:#1f2937;background:#f4f2ed}
+body{margin:0;min-height:100vh}.topbar{background:#172b3a;color:#f8fafc;padding:20px 27px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.eyebrow,.detail-kicker{font-size:10px;letter-spacing:.16em;font-weight:800;color:#c8a96a}.topbar h1{margin:5px 0;font-family:Georgia,serif;font-size:clamp(25px,3vw,36px);font-weight:500}.topbar p{margin:0;color:#cbd5df;font-size:13px}.top-actions{font-size:12px;color:#d8e0e6;white-space:nowrap}.status-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#8fc49a;margin-right:8px}
+.layout{min-height:calc(100vh - 125px);display:grid;grid-template-columns:360px minmax(0,1fr)}.sidebar{background:#fff;padding:20px;overflow:auto;max-height:calc(100vh - 125px);border-right:1px solid #e5e1d9}
+.search-label{display:block;font-size:12px;font-weight:700;margin-bottom:8px}input,select{width:100%;border:1px solid #d9d6ce;border-radius:8px;background:#fff;padding:11px 12px;font:inherit;font-size:13px;outline:none}input:focus,select:focus{border-color:#9a7843;box-shadow:0 0 0 3px #c8a96a22}.filter-row{display:flex;align-items:center;gap:12px;margin:13px 0 20px}.filter-row label{font-size:12px;color:#6b7280}.filter-row select{flex:1;padding:8px}.result-heading{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #eee;padding-bottom:9px;font-size:12px}.result-heading span{font-size:9px;letter-spacing:.12em;color:#9ca3af;font-weight:800}.journey-list{padding:7px 0}.journey-card{width:100%;display:block;text-align:left;background:#fff;border:0;border-bottom:1px solid #eee;padding:13px 8px;cursor:pointer;border-radius:7px;color:inherit}.journey-card:hover,.journey-card.active{background:#f7f4ee}.journey-card.active{box-shadow:inset 3px 0 #a7834e}.journey-name{font-family:Georgia,serif;font-size:17px;margin-bottom:4px}.journey-meta{font-size:10px;color:#8b7657;font-weight:700;letter-spacing:.04em}.journey-summary{font-size:11px;color:#68717b;margin-top:5px;line-height:1.45}.empty{padding:20px 8px;color:#6b7280;font-size:13px}
+.detail-panel{margin-top:13px;padding:15px;background:#f7f5f0;border:1px solid #ebe6dc;border-radius:10px}.detail-panel h2{font:500 21px Georgia,serif;margin:6px 0}.detail-panel p{font-size:12px;line-height:1.55;color:#58616b}.scripture{font-size:11px;font-weight:700;color:#8b693c;margin:12px 0}.note{border-top:1px solid #e5dfd3;padding-top:10px;font-size:10px!important;color:#777!important}
+.workspace{min-width:0;display:flex;flex-direction:column}.map-wrap{height:56vh;min-height:390px;position:relative}.map-wrap #map{height:100%;width:100%;background:#e8e4db}.map-legend{position:absolute;z-index:500;bottom:18px;left:18px;background:#fff;padding:10px 13px;border-radius:8px;box-shadow:0 2px 12px #0002;font-size:11px;display:flex;align-items:center;gap:8px}.legend-line{width:22px;height:3px;background:#a16f39}.legend-pin{width:9px;height:9px;border-radius:50%;background:#a16f39;margin-left:8px}
+.journey-explorer{padding:18px 22px 24px;background:#f8f7f3;border-top:1px solid #e4e0d7}.explorer-header{display:flex;align-items:end;justify-content:space-between;gap:20px}.explorer-header h2{font:500 23px Georgia,serif;margin:4px 0 0}.timeline-help{font-size:11px;color:#737b83}.timeline{display:flex;gap:0;overflow-x:auto;padding:18px 2px 14px;scrollbar-width:thin}.timeline-stop{position:relative;flex:1 0 132px;min-width:132px;border:0;background:transparent;text-align:left;padding:19px 12px 8px 0;cursor:pointer;color:#29323a}.timeline-stop:before{content:"";position:absolute;top:7px;left:0;right:0;height:2px;background:#d7cbb8}.timeline-stop:first-child:before{left:5px}.timeline-stop:last-child:before{right:calc(100% - 13px)}.timeline-stop:after{content:"";position:absolute;top:1px;left:0;width:13px;height:13px;border-radius:50%;background:#c6b79f;border:2px solid #f8f7f3;box-shadow:0 0 0 1px #c6b79f}.timeline-stop.active:after{background:#a16f39;box-shadow:0 0 0 2px #a16f39}.timeline-stop .stop-number{display:block;font-size:9px;color:#9a7843;font-weight:800;letter-spacing:.1em;margin-bottom:4px}.timeline-stop strong{font:500 15px Georgia,serif;display:block}.timeline-stop .timeline-time{display:block;color:#8b693c;font-size:10px;font-weight:700;line-height:1.35;margin-top:4px}.timeline-stop small{display:block;color:#737b83;font-size:10px;line-height:1.35;margin-top:4px}.timeline-stop.active strong{color:#8b602f}
+.stop-detail{background:#fff;border:1px solid #e8e2d7;border-radius:10px;padding:15px 17px;min-height:125px}.stop-detail h3{font:500 20px Georgia,serif;margin:4px 0 6px}.stop-detail p{font-size:12px;line-height:1.6;color:#56616b;margin:6px 0}.reference-label{font-size:9px;letter-spacing:.13em;font-weight:800;color:#9a7843}.passage-link{display:inline-block;margin-top:7px;font-size:11px;font-weight:700;color:#76542e;text-decoration:none;border-bottom:1px solid #c9b18e;padding-bottom:2px}.passage-link:hover{color:#172b3a}.uncertainty{display:inline-block;margin-top:8px;padding:4px 7px;background:#f5eee2;border-radius:5px;color:#795a31;font-size:10px}.stop-empty{font-size:12px;color:#737b83;padding:15px 0}
+.leaflet-popup-content{font:12px/1.5 system-ui}.popup-title{font-weight:700;font-size:13px}.popup-ref{color:#8b693c;font-weight:700}footer{text-align:center;padding:10px;color:#858585;font-size:10px;background:#f4f2ed}
+@media(max-width:900px){.layout{grid-template-columns:1fr}.sidebar{max-height:none;border-right:0;border-bottom:1px solid #ddd}.map-wrap{height:52vh;min-height:350px}.explorer-header{align-items:flex-start;flex-direction:column;gap:5px}.top-actions{display:none}}
+
+.nation-control{position:absolute;z-index:600;top:16px;right:16px;width:220px;background:#fff;border:1px solid #dedbd3;border-radius:9px;box-shadow:0 2px 12px #0002;overflow:hidden;font-size:11px}
+.nation-control>button{width:100%;border:0;background:#fff;padding:11px 12px;text-align:left;font:700 11px system-ui;color:#273744;cursor:pointer;display:flex;justify-content:space-between}
+.nation-options{padding:0 12px 10px;border-top:1px solid #eee}
+.nation-options label{display:flex;align-items:center;gap:7px;padding:6px 0;cursor:pointer;color:#39434c}
+.nation-options input{width:auto;margin:0;accent-color:#8c6a3d}
+.nation-options p{font-size:9px;line-height:1.4;color:#858585;border-top:1px solid #eee;padding-top:8px;margin:5px 0 0}
+.swatch{width:12px;height:12px;border-radius:3px;display:inline-block;flex:none;border:1px solid #0002}
+.swatch.philistine{background:#d98b82}.swatch.israel{background:#d7b65f}.swatch.moab{background:#9aaf83}.swatch.ammon{background:#8baec0}.swatch.edom{background:#b69ac9}.swatch.phoenicia{background:#79aaa0}
+@media(max-width:900px){.nation-control{top:12px;right:10px;width:190px}.map-legend{bottom:12px;left:10px}}
+
+.era-picker{padding:9px 0 10px;margin-bottom:5px;border-bottom:1px solid #eee;display:grid;gap:5px}
+.era-picker>label{font-size:10px;color:#777;font-weight:700}
+.era-picker input{padding:0;width:100%;accent-color:#9a7843}
+.era-picker strong{font:500 15px Georgia,serif;color:#293744}
+.era-picker small{font-size:9px;color:#777}
+.era-ticks{display:flex;justify-content:space-between;color:#999;font-size:8px}
+
+.era-auto-note{display:block;margin-top:7px;color:#66716f;font-size:.72rem;line-height:1.35}
+
+
+/* Archaeological cross-reference cards with keyboard/touch-accessible image previews */
+.archaeology-section{margin-top:15px;padding-top:13px;border-top:1px solid #e8e2d7}
+.evidence-item{position:relative;margin-top:9px;padding:11px 12px;background:#fbfaf7;border:1px solid #e7e0d4;border-radius:8px}
+.evidence-heading{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:750;color:#273744}
+.evidence-icon{color:#9a7843;font-size:13px}
+.evidence-hint{margin-left:auto;font-size:9px;font-weight:600;color:#9a7843;white-space:nowrap}
+.evidence-meta{margin:5px 0;font-size:10px;color:#8b693c;font-weight:700}
+.evidence-item p{margin:6px 0;font-size:11px;line-height:1.5;color:#56616b}
+.evidence-strength{font-size:10px;line-height:1.4;color:#475c4c;background:#eef3ed;border-radius:5px;padding:6px 8px;margin-top:7px}
+.evidence-source{display:inline-block;margin-top:8px;font-size:10px;font-weight:700;color:#76542e;text-decoration:none;border-bottom:1px solid #c9b18e;padding-bottom:2px}
+.evidence-source:hover{color:#172b3a}
+.evidence-preview{display:none;position:absolute;z-index:1200;left:calc(100% + 10px);top:0;width:min(300px,70vw);padding:7px;background:#fff;border:1px solid #ddd5c8;border-radius:9px;box-shadow:0 8px 28px #0003;pointer-events:none}
+.evidence-preview img{display:block;width:100%;max-height:190px;object-fit:cover;border-radius:5px}
+.evidence-preview span{display:block;font-size:9px;color:#68717b;padding:5px 2px 1px}
+.evidence-item:hover .evidence-preview,.evidence-item:focus-within .evidence-preview,.evidence-item:focus .evidence-preview{display:block}
+.archaeology-caveat,.archaeology-none{font-size:10px!important;line-height:1.45!important;color:#777!important;margin-top:9px!important}
+@media(max-width:900px){.evidence-preview{left:0;top:auto;bottom:calc(100% + 7px);width:min(300px,80vw)}}

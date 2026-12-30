@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Biblical Journeys Atlas</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <div class="eyebrow">SCRIPTURE · GEOGRAPHY · HISTORY</div>
+      <h1>Biblical Journeys Atlas</h1>
+      <p>Explore biblical journeys, locations, and their Scripture references.</p>
+    </div>
+    <div class="top-actions"><span class="status-dot"></span><span>Local prototype</span></div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <label class="search-label" for="search">Search journeys, people, places, or Scripture</label>
+      <input id="search" type="search" placeholder="Try “Tabernacle”, “Shiloh”, or “Acts 13”…" autocomplete="off">
+      <div class="filter-row">
+        <label for="category">Category</label>
+        <select id="category">
+          <option value="all">All journeys</option>
+          <option value="Patriarchs">Patriarchs</option>
+          <option value="Israel">Israel</option>
+          <option value="Tabernacle">Tabernacle</option>
+          <option value="Ark">Ark of the Covenant</option>
+          <option value="New Testament">New Testament</option>
+        </select>
+      </div>
+      <div class="result-heading"><strong id="result-count">0 journeys</strong><span>SELECT A JOURNEY</span></div>
+      <div id="journey-list" class="journey-list"></div>
+      <section class="detail-panel">
+        <div class="detail-kicker">JOURNEY OVERVIEW</div>
+        <h2 id="detail-title">Choose a journey</h2>
+        <p id="detail-description">Select a journey to explore its locations and Scripture references.</p>
+        <div id="detail-scripture" class="scripture"></div>
+        <p class="note">Routes are schematic connections between listed locations, not verified ancient roads. Each stop distinguishes what Scripture states from historical or geographical uncertainty.</p>
+      </section>
+    </aside>
+
+    <section class="workspace">
+      <div class="map-wrap">
+        <div id="map" aria-label="Map of biblical journeys"></div>
+        <div class="map-legend"><span class="legend-line"></span> Schematic route <span class="legend-pin"></span> Location</div>
+        <div class="nation-control">
+          <button id="nation-toggle" type="button" aria-expanded="true">Nations &amp; territories <span id="nation-chevron">−</span></button>
+          <div id="nation-options" class="nation-options">
+            <div class="era-picker">
+              <label for="era-slider">Historical period</label>
+              <input id="era-slider" type="range" min="0" max="6" step="1" value="2">
+              <strong id="era-name">United Kingdom</strong>
+              <small id="era-dates">c. 1050–930 BC · broad traditional dating</small>
+              <div class="era-ticks"><span>Patriarchs</span><span>Exodus</span><span>Judges</span><span>United</span><span>Divided</span><span>Exile</span><span>NT</span></div>
+              <small class="era-auto-note">Automatically follows the selected journey and timeline stop. You can still adjust it manually.</small>
+            </div>
+            <label><input type="checkbox" data-nation="philistine" checked> <span class="swatch philistine"></span> Philistines</label>
+            <label><input type="checkbox" data-nation="israel" checked> <span class="swatch israel"></span> Israel (hill country)</label>
+            <label><input type="checkbox" data-nation="moab" checked> <span class="swatch moab"></span> Moab</label>
+            <label><input type="checkbox" data-nation="ammon" checked> <span class="swatch ammon"></span> Ammon</label>
+            <label><input type="checkbox" data-nation="edom" checked> <span class="swatch edom"></span> Edom</label>
+            <label><input type="checkbox" data-nation="phoenicia" checked> <span class="swatch phoenicia"></span> Phoenicia</label>
+            <p>Approximate cultural regions, not surveyed borders. Boundaries varied by period.</p>
+          </div>
+        </div>
+      </div>
+      <section class="journey-explorer">
+        <div class="explorer-header">
+          <div><div class="detail-kicker">FOLLOW THE JOURNEY</div><h2 id="timeline-heading">Journey timeline</h2></div>
+          <div class="timeline-help">Select a stop to focus the map and read its Scripture notes.</div>
+        </div>
+        <div id="timeline" class="timeline" aria-label="Journey timeline"></div>
+        <article class="stop-detail" id="stop-detail" aria-live="polite">
+          <div class="stop-empty">Choose a journey stop from the timeline or map.</div>
+        </article>
+      </section>
+    </section>
+  </main>
+  <footer>Free prototype · No account or API key required · Map tiles and Bible passage links require internet access</footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="journeys.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
