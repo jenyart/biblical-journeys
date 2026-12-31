@@ -71,6 +71,7 @@ Timeline stops now show BC or AD calendar estimates where a broad historical est
 ## Archaeological cross-references
 Selected journey stops now include a sourced archaeology card. Hover or keyboard-focus the card to preview a site photograph; use its source link to read the underlying report or research page. On touch devices, tap/focus the card to reveal the preview.
 
+Deployment refresh – December 31
 The cards distinguish evidence for an ancient site's occupation, identity, or material culture from evidence for a specific biblical event. For example, excavations at Shiloh document ancient occupation and finds, but do not identify physical remains of the tent-like Tabernacle. Places without a card display a note that the atlas has not yet added a sourced entry; this is not a claim that no evidence exists.
 
 Images and source pages are hosted externally and require an internet connection. Initial coverage: Shiloh, Ashdod, Gath, Ekron, and Jerusalem. Additional sites can be added as each is researched and sourced.
