@@ -96,12 +96,19 @@ function renderList(){
   });
 }
 function renderTimeline(j){
-  document.getElementById("timeline-heading").textContent=j.name+" · timeline";
+  const heading=document.getElementById("timeline-heading");
+  if(heading) heading.textContent=(j?.name||"Journey")+" · timeline";
   timelineEl.innerHTML="";
-  j.stops.forEach((s,i)=>{
+  if(!Array.isArray(j?.stops)||j.stops.length===0){
+    timelineEl.innerHTML='<div class="timeline-empty">No timeline stops are available for this journey.</div>';
+    return;
+  }
+  j.stops.forEach((stop,i)=>{
     const b=document.createElement("button");
+    b.type="button";
     b.className="timeline-stop"+(i===activeStopIndex?" active":"");
-    b.innerHTML=`<span class="stop-number">STOP ${String(i+1).padStart(2,"0")}</span><strong>${escapeHtml(s.name)}</strong><span class="timeline-time">${escapeHtml(s.timeLabel||"Date not established")}</span><small>${escapeHtml(s.ref)}</small>`;
+    b.setAttribute("aria-pressed",String(i===activeStopIndex));
+    b.innerHTML=`<span class="stop-number">STOP ${String(i+1).padStart(2,"0")}</span><strong>${escapeHtml(stop.name||"Unnamed stop")}</strong><span class="timeline-time">${escapeHtml(stop.timeLabel||"Date not established")}</span><small>${escapeHtml(stop.ref||"")}</small>`;
     b.addEventListener("click",()=>selectStop(i,true));
     timelineEl.appendChild(b);
   });
@@ -202,12 +209,20 @@ function renderStopDetail(j,s,i){
 function selectStop(index,pan){
   const j=JOURNEYS.find(x=>x.id===activeId); if(!j||!j.stops[index])return;
   activeStopIndex=index;
-  [...timelineEl.children].forEach((el,i)=>el.classList.toggle("active",i===index));
+  [...timelineEl.querySelectorAll(".timeline-stop")].forEach((el,i)=>{
+    const active=i===index;
+    el.classList.toggle("active",active);
+    el.setAttribute("aria-pressed",String(active));
+  });
   const s=j.stops[index];
   setHistoricalPeriod(Number.isInteger(s.eraIndex)?s.eraIndex:j.eraIndex);
   renderStopDetail(j,s,index);
-  markers[index]?.openPopup();
-  if(pan) map.flyTo([s.lat,s.lng],Math.max(map.getZoom(),7),{duration:.65});
+  if(pan){
+    map.once("moveend",()=>markers[index]?.openPopup());
+    map.flyTo([s.lat,s.lng],Math.max(map.getZoom(),7),{duration:.65});
+  } else {
+    markers[index]?.openPopup();
+  }
 }
 function selectJourney(id){
   const j=JOURNEYS.find(x=>x.id===id); if(!j)return;
@@ -233,4 +248,9 @@ function selectJourney(id){
 searchInput.addEventListener("input",renderList);
 categorySelect.addEventListener("change",renderList);
 renderList();
-selectJourney(JOURNEYS.some(j=>j.id==="tabernacle")?"tabernacle":"ark");
+const initialJourney=JOURNEYS.find(j=>j.id==="tabernacle")||JOURNEYS[0];
+if(initialJourney) selectJourney(initialJourney.id);
+else {
+  document.getElementById("timeline-heading").textContent="Journey timeline";
+  timelineEl.innerHTML='<div class="timeline-empty">No journey data is available yet.</div>';
+}
