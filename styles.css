@@ -48,3 +48,13 @@ body{margin:0;min-height:100vh}.topbar{background:#172b3a;color:#f8fafc;padding:
 .evidence-item:hover .evidence-preview,.evidence-item:focus-within .evidence-preview,.evidence-item:focus .evidence-preview{display:block}
 .archaeology-caveat,.archaeology-none{font-size:10px!important;line-height:1.45!important;color:#777!important;margin-top:9px!important}
 @media(max-width:900px){.evidence-preview{left:0;top:auto;bottom:calc(100% + 7px);width:min(300px,80vw)}}
+
+
+/* Timeline resilience and narrow-screen layout */
+.timeline-empty{padding:12px 0;color:#737b83;font-size:12px}
+.timeline-stop:focus-visible{outline:2px solid #a16f39;outline-offset:3px;border-radius:4px}
+@media(max-width:700px){
+  .journey-explorer{padding:15px 14px 20px}
+  .explorer-header{align-items:flex-start;flex-direction:column;gap:7px}
+  .timeline-stop{flex-basis:145px;min-width:145px}
+}
