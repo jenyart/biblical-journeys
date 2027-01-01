@@ -1,6 +1,6 @@
 const svg=document.getElementById("family-tree"),scroll=document.getElementById("tree-scroll"),panel=document.getElementById("person-panel");
 const NS="http://www.w3.org/2000/svg", people=BIBLE_PEOPLE, byId=Object.fromEntries(people.map(p=>[p.id,p]));
-const generations=Math.max(...people.map(p=>p.gen))+1,genH=94,laneW=118,margin=76;
+const generations=Math.max(...people.map(p=>p.gen))+1,genH=88,laneW=86,margin=52;
 const maxLane=Math.max(...people.map(p=>p.lane))+1,width=maxLane*laneW+margin*2,height=generations*genH+130;
 svg.setAttribute("viewBox",`0 0 ${width} ${height}`);svg.setAttribute("width",width);svg.setAttribute("height",height);
 const pos={};for(const p of people){pos[p.id]={x:margin+p.lane*laneW,y:75+p.gen*genH};}
