@@ -36,7 +36,7 @@ const BIBLE_PEOPLE = [
 {id:"esau",name:"Esau",gen:21,lane:3,parents:["isaac","rebekah"],spouse:[],story:true,refs:"Genesis 25:19–34; 27; 32–36; Hebrews 12:16–17",summary:"Isaac and Rebekah’s elder twin son; he sold his birthright and became the father of the Edomites.",count:null},
 {id:"jacob",name:"Jacob / Israel",gen:21,lane:5,parents:["isaac","rebekah"],spouse:["leah","rachel"],story:true,refs:"Genesis 25:19–50:14; Matthew 1:2; Romans 9:10–13",summary:"Younger twin of Esau. God renamed him Israel; his twelve sons became the heads of Israel’s tribes.",count:null},
 {id:"leah",name:"Leah",gen:21,lane:6,parents:[],spouse:["jacob"],story:true,refs:"Genesis 29:16–35; 30:9–21; 49:31",summary:"Jacob’s wife and mother of six of his sons, including Judah and Levi, as well as daughter Dinah.",count:null},
-{id:"rachel",name:"Rachel",gen:21,lane:7,parents:[],spouse:["jacob"],story:true,refs:"Genesis 29:6–30:24; 35:16–20; 48:7",summary:"Jacob’s beloved wife and mother of Joseph and Benjamin.",count:null}
+{id:"rachel",name:"Rachel",gen:21,lane:7,parents:[],spouse:["jacob"],story:true,refs:"Genesis 29:6–30:24; 35:16–20; 48:7",summary:"Jacob’s beloved wife and mother of Joseph and Benjamin.",count:null},
 
 {id:"bilhah",name:"Bilhah",gen:21,lane:8,parents:[],spouse:["jacob"],story:true,refs:"Genesis 29:29; 30:1–8; 35:22; 46:25",summary:"Rachel’s servant, given to Jacob as a wife; mother of Dan and Naphtali.",count:null},
 {id:"zilpah",name:"Zilpah",gen:21,lane:9,parents:[],spouse:["jacob"],story:true,refs:"Genesis 29:24; 30:9–13; 35:26; 46:18",summary:"Leah’s servant, given to Jacob as a wife; mother of Gad and Asher.",count:null},
