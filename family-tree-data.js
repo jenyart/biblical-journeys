@@ -99,7 +99,7 @@ const BIBLE_PEOPLE = [
 {id:"massa",name:"Massa",gen:21,lane:6,parents:["ishmael"],spouse:[],story:false,refs:"Genesis 25:14; Proverbs 30:1",summary:"Son of Ishmael.",count:2},
 {id:"hadar",name:"Hadar",gen:21,lane:7,parents:["ishmael"],spouse:[],story:false,refs:"Genesis 25:15; 1 Chronicles 1:30",summary:"Son of Ishmael.",count:2},
 {id:"tema",name:"Tema",gen:21,lane:8,parents:["ishmael"],spouse:[],story:false,refs:"Genesis 25:15; Isaiah 21:14; Job 6:19",summary:"Son of Ishmael; ancestor associated with Tema.",count:null},
-{id:"japh-cush",name:"Cush",gen:11,lane:24,parents:["ham"],spouse:[],story:false,refs:"Genesis 10:6–8; 1 Chronicles 1:8–10",summary:"Son of Ham; father of several descendants including Nimrod.",count:null},
+{id:"cush",name:"Cush",gen:11,lane:24,parents:["ham"],spouse:[],story:false,refs:"Genesis 10:6–8; 1 Chronicles 1:8–10",summary:"Son of Ham; father of several descendants including Nimrod.",count:null},
 {id:"mizraim",name:"Mizraim (Egypt)",gen:11,lane:25,parents:["ham"],spouse:[],story:false,refs:"Genesis 10:6,13–14; 1 Chronicles 1:8,11–12",summary:"Son of Ham; the biblical ancestor associated with Egypt.",count:4},
 {id:"put",name:"Put",gen:11,lane:26,parents:["ham"],spouse:[],story:false,refs:"Genesis 10:6; 1 Chronicles 1:8",summary:"Son of Ham; ancestor associated with the people of Put.",count:2},
 {id:"canaan",name:"Canaan",gen:11,lane:27,parents:["ham"],spouse:[],story:true,refs:"Genesis 9:18,22–27; 10:6,15–19",summary:"Son of Ham; his descendants are listed as peoples of Canaan.",count:9},
@@ -116,7 +116,7 @@ const BIBLE_PEOPLE = [
 {id:"tarshish",name:"Tarshish",gen:12,lane:32,parents:["javan"],spouse:[],story:false,refs:"Genesis 10:4; 1 Chronicles 1:7",summary:"Son of Javan; the name is also used for a place in Scripture.",count:2},
 {id:"sidon",name:"Sidon",gen:12,lane:27,parents:["canaan"],spouse:[],story:false,refs:"Genesis 10:15; 1 Chronicles 1:13",summary:"Firstborn of Canaan; associated with the Sidonians.",count:2},
 {id:"heth",name:"Heth",gen:12,lane:26,parents:["canaan"],spouse:[],story:false,refs:"Genesis 10:15; 1 Chronicles 1:13",summary:"Ancestor named among Canaan’s sons; distinguish the person Heth from the Hittites.",count:58},
-{id:"esau-wife-basemath",name:"Basemath",gen:22,lane:10,parents:[],spouse:["esau"],story:false,refs:"Genesis 26:34; 36:2–3",summary:"One of Esau’s wives; Genesis gives multiple names for Esau’s wives across passages.",count:null},
+{id:"esau-wife-basemath",name:"Basemath",gen:21,lane:10,parents:[],spouse:["esau"],story:false,refs:"Genesis 26:34; 36:2–3",summary:"One of Esau’s wives; Genesis gives multiple names for Esau’s wives across passages.",count:null},
 {id:"eliphaz",name:"Eliphaz",gen:22,lane:11,parents:["esau"],spouse:[],story:false,refs:"Genesis 36:4,10–12; 1 Chronicles 1:35–36",summary:"Esau’s son by Adah; father of Teman, Omar, Zepho, Gatam, and Kenaz.",count:8},
 {id:"reuel-esau",name:"Reuel",gen:22,lane:12,parents:["esau"],spouse:[],story:false,refs:"Genesis 36:4,10,13; 1 Chronicles 1:35,37",summary:"Esau’s son by Basemath; not the same person as other biblical men named Reuel.",count:6},
 {id:"jeush",name:"Jeush",gen:22,lane:13,parents:["esau"],spouse:[],story:false,refs:"Genesis 36:5,14; 1 Chronicles 1:35",summary:"Son of Esau.",count:4},
@@ -124,4 +124,6 @@ const BIBLE_PEOPLE = [
 {id:"korah-esau",name:"Korah",gen:22,lane:15,parents:["esau"],spouse:[],story:false,refs:"Genesis 36:5,14,16; 1 Chronicles 1:35",summary:"Son of Esau; distinguish from other biblical people named Korah.",count:4},
 {id:"amalek",name:"Amalek",gen:23,lane:11,parents:["eliphaz"],spouse:[],story:true,refs:"Genesis 36:12,16; Exodus 17:8–16; Deuteronomy 25:17–19",summary:"Son of Eliphaz and Timna; ancestor associated with the Amalekites.",count:2},
 {id:"teman",name:"Teman",gen:23,lane:12,parents:["eliphaz"],spouse:[],story:false,refs:"Genesis 36:11,15; Obadiah 1:9",summary:"Son of Eliphaz; ancestor associated with Teman.",count:5}
+{id:"adah",name:"Adah",gen:21,lane:11,parents:[],spouse:["esau"],story:false,refs:"Genesis 36:2–4,10,12,16",summary:"One of Esau’s wives and the mother of Eliphaz.",count:null},
+{id:"oholibamah",name:"Oholibamah",gen:21,lane:12,parents:[],spouse:["esau"],story:false,refs:"Genesis 36:2,5,14,18,25",summary:"One of Esau’s wives and the mother of Jeush, Jalam, and Korah.",count:null}
 ];
