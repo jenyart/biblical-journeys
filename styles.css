@@ -58,3 +58,9 @@ body{margin:0;min-height:100vh}.topbar{background:#172b3a;color:#f8fafc;padding:
   .explorer-header{align-items:flex-start;flex-direction:column;gap:7px}
   .timeline-stop{flex-basis:145px;min-width:145px}
 }
+
+
+/* Numbered journey markers */
+.numbered-map-icon{background:transparent;border:0}
+.map-number-marker{display:flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:#a16f39;color:#fff;border:2px solid #fff;box-shadow:0 2px 7px #172b3a66;font:800 13px/1 Inter,ui-sans-serif,system-ui,sans-serif;transition:transform .15s ease,background .15s ease;}
+.map-number-marker.active{background:#172b3a;border:3px solid #d9b66f;transform:scale(1.13);box-shadow:0 2px 9px #172b3a88}
