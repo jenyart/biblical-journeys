@@ -103,7 +103,7 @@ const BIBLE_PEOPLE = [
 {id:"mizraim",name:"Mizraim (Egypt)",gen:11,lane:25,parents:["ham"],spouse:[],story:false,refs:"Genesis 10:6,13–14; 1 Chronicles 1:8,11–12",summary:"Son of Ham; the biblical ancestor associated with Egypt.",count:4},
 {id:"put",name:"Put",gen:11,lane:26,parents:["ham"],spouse:[],story:false,refs:"Genesis 10:6; 1 Chronicles 1:8",summary:"Son of Ham; ancestor associated with the people of Put.",count:2},
 {id:"canaan",name:"Canaan",gen:11,lane:27,parents:["ham"],spouse:[],story:true,refs:"Genesis 9:18,22–27; 10:6,15–19",summary:"Son of Ham; his descendants are listed as peoples of Canaan.",count:9},
-{id:"nimrod",name:"Nimrod",gen:12,lane:24,parents:["japh-cush"],spouse:[],story:true,refs:"Genesis 10:8–12; 1 Chronicles 1:10",summary:"A mighty one and kingdom-builder associated with Babel, Erech, Akkad, and other cities.",count:4},
+{id:"nimrod",name:"Nimrod",gen:12,lane:24,parents:["cush"],spouse:[],story:true,refs:"Genesis 10:8–12; 1 Chronicles 1:10",summary:"A mighty one and kingdom-builder associated with Babel, Erech, Akkad, and other cities.",count:4},
 {id:"gomer",name:"Gomer",gen:11,lane:28,parents:["japheth"],spouse:[],story:false,refs:"Genesis 10:2–3; 1 Chronicles 1:5–6",summary:"Son of Japheth; father of Ashkenaz, Riphath, and Togarmah.",count:5},
 {id:"magog",name:"Magog",gen:11,lane:29,parents:["japheth"],spouse:[],story:false,refs:"Genesis 10:2; Ezekiel 38–39; 1 Chronicles 1:5",summary:"Son of Japheth and ancestor associated with Magog in later prophetic passages.",count:2},
 {id:"madai",name:"Madai",gen:11,lane:30,parents:["japheth"],spouse:[],story:false,refs:"Genesis 10:2; 1 Chronicles 1:5",summary:"Son of Japheth; associated with the Medes.",count:2},
@@ -126,4 +126,5 @@ const BIBLE_PEOPLE = [
 {id:"teman",name:"Teman",gen:23,lane:12,parents:["eliphaz"],spouse:[],story:false,refs:"Genesis 36:11,15; Obadiah 1:9",summary:"Son of Eliphaz; ancestor associated with Teman.",count:5}
 {id:"adah",name:"Adah",gen:21,lane:11,parents:[],spouse:["esau"],story:false,refs:"Genesis 36:2–4,10,12,16",summary:"One of Esau’s wives and the mother of Eliphaz.",count:null},
 {id:"oholibamah",name:"Oholibamah",gen:21,lane:12,parents:[],spouse:["esau"],story:false,refs:"Genesis 36:2,5,14,18,25",summary:"One of Esau’s wives and the mother of Jeush, Jalam, and Korah.",count:null}
+{id:"asenath",name:"Asenath",gen:22,lane:13,parents:[],spouse:["joseph"],story:false,refs:"Genesis 41:45,50–52; 46:20",summary:"Egyptian wife of Joseph and mother of Manasseh and Ephraim.",count:null}
 ];
