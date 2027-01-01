@@ -206,9 +206,19 @@ function renderStopDetail(j,s,i){
     ${uncertainty?'<div class="uncertainty">Research note: check the distinction between explicit biblical statements and historical identification.</div>':""}
     ${renderArchaeology(s.name)}`;
 }
+function createNumberedMapIcon(number,active=false){
+  return L.divIcon({
+    className:"numbered-map-icon",
+    html:`<span class="map-number-marker${active?" active":""}">${number}</span>`,
+    iconSize:[34,34],
+    iconAnchor:[17,17],
+    popupAnchor:[0,-17]
+  });
+}
 function selectStop(index,pan){
   const j=JOURNEYS.find(x=>x.id===activeId); if(!j||!j.stops[index])return;
   activeStopIndex=index;
+  markers.forEach((marker,i)=>marker.setIcon(createNumberedMapIcon(i+1,i===index)));
   [...timelineEl.querySelectorAll(".timeline-stop")].forEach((el,i)=>{
     const active=i===index;
     el.classList.toggle("active",active);
@@ -234,7 +244,7 @@ function selectJourney(id){
   const coords=[];
   j.stops.forEach((s,i)=>{
     coords.push([s.lat,s.lng]);
-    const marker=L.marker([s.lat,s.lng]).addTo(map).bindPopup(
+    const marker=L.marker([s.lat,s.lng],{icon:createNumberedMapIcon(i+1,i===0),keyboard:true,title:`${i+1}. ${s.name}`}).addTo(map).bindPopup(
       `<div class="popup-title">${i+1}. ${escapeHtml(s.name)}</div><div class="popup-ref">${escapeHtml(s.ref)}</div><div>${escapeHtml(s.detail)}</div>`
     );
     marker.on("click",()=>selectStop(i,false));
